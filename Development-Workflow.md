@@ -117,18 +117,18 @@ Use VS Code Live Server extension for automatic reload:
 
 Before committing, test:
 
-#### ✅ Both Languages
+#### Both Languages
 
 - Norwegian version (`/`)
 - English version (`/en/`)
 
-#### ✅ Multiple Pages
+#### Multiple Pages
 
 - Home page
 - Pages affected by your changes
 - Header and footer on all pages
 
-#### ✅ Responsive Design
+#### Responsive Design
 
 Test on different screen sizes:
 
@@ -138,7 +138,7 @@ Test on different screen sizes:
 
 **Browser DevTools**: Press `F12` → Toggle device toolbar
 
-#### ✅ Cross-Browser Compatibility
+#### Cross-Browser Compatibility
 
 Test on:
 
@@ -146,7 +146,7 @@ Test on:
 - Firefox
 - Safari (if on macOS)
 
-#### ✅ Dynamic Content
+#### Dynamic Content
 
 - Member profiles loading
 - News items rendering

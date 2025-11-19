@@ -161,12 +161,12 @@ function formatDate(dateString, language) {
 
 ### Benefits of JSON-Based News
 
-- ✅ Easier to add/edit news items
-- ✅ Automatic sorting by date
-- ✅ Better maintainability
-- ✅ Reusable across pages (featured news on home page)
-- ✅ Can add filtering/search functionality
-- ✅ SEO-friendly with proper metadata
+- Easier to add/edit news items
+- Automatic sorting by date
+- Better maintainability
+- Reusable across pages (featured news on home page)
+- Can add filtering/search functionality
+- SEO-friendly with proper metadata
 
 ## News Categories
 

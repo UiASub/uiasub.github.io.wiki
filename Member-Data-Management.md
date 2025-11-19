@@ -41,12 +41,12 @@ Each member in the JSON array has the following fields:
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
-| `id` | Number | ✅ | Unique identifier for the member |
-| `image` | String | ✅ | Filename of profile picture in `images/profie_shared/` |
-| `name` | String | ✅ | Full name (use "Medlem" for generic placeholders) |
-| `role_no` | String | ✅ | Role/title in Norwegian |
-| `role_en` | String | ✅ | Role/title in English |
-| `group` | String | ✅ | Section ID (see Groups below) |
+| `id` | Number | | Unique identifier for the member |
+| `image` | String | | Filename of profile picture in `images/profie_shared/` |
+| `name` | String | | Full name (use "Medlem" for generic placeholders) |
+| `role_no` | String | | Role/title in Norwegian |
+| `role_en` | String | | Role/title in English |
+| `group` | String | | Section ID (see Groups below) |
 
 ## Groups (Team Sections)
 
@@ -166,20 +166,20 @@ Use a generic placeholder image and "Medlem" as the name.
 
 **Check**:
 
-1. ✅ JSON syntax is valid (no missing commas or brackets)
-2. ✅ `group` value matches one of the valid groups
-3. ✅ Image file exists in `images/profie_shared/`
-4. ✅ Image filename matches exactly (case-sensitive)
-5. ✅ Browser cache cleared (Ctrl+Shift+R / Cmd+Shift+R)
+1. JSON syntax is valid (no missing commas or brackets)
+2. `group` value matches one of the valid groups
+3. Image file exists in `images/profie_shared/`
+4. Image filename matches exactly (case-sensitive)
+5. Browser cache cleared (Ctrl+Shift+R / Cmd+Shift+R)
 
 ### Image not loading
 
 **Check**:
 
-1. ✅ File path is correct
-2. ✅ File extension matches (`.jpg` vs `.jpeg`)
-3. ✅ No spaces in filename
-4. ✅ Image file is not corrupted
+1. File path is correct
+2. File extension matches (`.jpg` vs `.jpeg`)
+3. No spaces in filename
+4. Image file is not corrupted
 
 ### Wrong language displayed
 

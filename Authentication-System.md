@@ -281,11 +281,11 @@ The header (`header.html` + `js/header.js`) dynamically updates based on auth st
 
 **Checklist**:
 
-1. ✅ Logged in via Discord
-2. ✅ Token exists in localStorage
-3. ✅ Required Discord role assigned
-4. ✅ Edge Function is running
-5. ✅ Not using private/incognito mode (clears localStorage)
+1. Logged in via Discord
+2. Token exists in localStorage
+3. Required Discord role assigned
+4. Edge Function is running
+5. Not using private/incognito mode (clears localStorage)
 
 ### Role verification failing
 

@@ -11,26 +11,26 @@ UiASub is a student organization at the University of Agder focused on underwate
 ### Getting Started
 
 - **[Quick Start](Quick‐start)** - Get up and running in minutes
-- **[Project Structure](Project‐Structure)** - Understanding the codebase organization
-- **[Development Workflow](Development‐Workflow)** - Best practices for development
+- **[Project Structure](Project-Structure)** - Understanding the codebase organization
+- **[Development Workflow](Development-Workflow)** - Best practices for development
 
 ### Content Management
 
-- **[Member Data Management](Member‐Data‐Management)** - Managing team member profiles
-- **[News & Updates](News‐Updates)** - Adding and managing news content
-- **[Sponsors Management](Sponsors‐Management)** - Managing sponsor information
+- **[Member Data Management](Member-Data-Management)** - Managing team member profiles
+- **[News & Updates](News-Updates)** - Adding and managing news content
+- **[Sponsors Management](Sponsors-Management)** - Managing sponsor information
 
 ### Technical Documentation
 
-- **[Styling & CSS](Styling‐CSS)** - CSS architecture and customization
-- **[JavaScript & Logic](JavaScript‐Logic)** - Frontend functionality and scripts
-- **[Authentication System](Authentication‐System)** - Discord OAuth and internal tools
-- **[PWA Features](PWA‐Features)** - Progressive Web App functionality
+- **[Styling & CSS](Styling-CSS)** - CSS architecture and customization
+- **[JavaScript & Logic](JavaScript-Logic)** - Frontend functionality and scripts
+- **[Authentication System](Authentication-System)** - Discord OAuth and internal tools
+- **[PWA Features](PWA-Features)** - Progressive Web App functionality
 
 ### Contributing
 
 - **[Contributing Guide](Contributing)** - How to contribute to the project
-- **[Code Standards](Code‐Standards)** - Coding conventions and best practices
+- **[Code Standards](Code-Standards)** - Coding conventions and best practices
 
 ## Quick Links
 

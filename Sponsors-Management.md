@@ -281,12 +281,12 @@ function renderSponsor(sponsor, language) {
 
 ### Benefits
 
-- ✅ Easier to add/remove/reorder sponsors
-- ✅ Consistent across Norwegian and English
-- ✅ Simple tier management
-- ✅ Can track sponsor history
-- ✅ Enables filtering and search
-- ✅ Reusable on other pages (footer sponsor logos)
+- Easier to add/remove/reorder sponsors
+- Consistent across Norwegian and English
+- Simple tier management
+- Can track sponsor history
+- Enables filtering and search
+- Reusable on other pages (footer sponsor logos)
 
 ## Sponsor Page Layout
 

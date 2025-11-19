@@ -1,42 +1,42 @@
-### 📚 UiASub Wiki
+### UiASub Wiki
 
-**[🏠 Home](Home)**
+**[Home](Home)**
 
 ---
 
-### 🚀 Getting Started
+### Getting Started
 
 - [Quick Start](Quick‐start)
-- [Project Structure](Project‐Structure)
-- [Development Workflow](Development‐Workflow)
+- [Project Structure](Project-Structure)
+- [Development Workflow](Development-Workflow)
 
 ---
 
-### 📝 Content Management
+### Content Management
 
-- [Member Data Management](Member‐Data‐Management)
-- [News & Updates](News‐Updates)
-- [Sponsors Management](Sponsors‐Management)
-
----
-
-### 🔧 Technical Docs
-
-- [Styling & CSS](Styling‐CSS)
-- [JavaScript & Logic](JavaScript‐Logic)
-- [Authentication System](Authentication‐System)
-- [PWA Features](PWA‐Features)
+- [Member Data Management](Member-Data-Management)
+- [News & Updates](News-Updates)
+- [Sponsors Management](Sponsors-Management)
 
 ---
 
-### 🤝 Contributing
+### Technical Docs
+
+- [Styling & CSS](Styling-CSS)
+- [JavaScript & Logic](JavaScript-Logic)
+- [Authentication System](Authentication-System)
+- [PWA Features](PWA-Features)
+
+---
+
+### Contributing
 
 - [Contributing Guide](Contributing)
-- [Code Standards](Code‐Standards)
+- [Code Standards](Code-Standards)
 
 ---
 
-### 🔗 Links
+### sLinks
 
 - [GitHub Repository](https://github.com/UiASub/uiasub.github.io)
 - [Live Website](https://uiasub.github.io)
@@ -45,6 +45,6 @@
 
 ---
 
-### 📧 Contact
+### Contact
 
 **<uia.submerged@gmail.com>**

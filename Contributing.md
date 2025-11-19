@@ -114,9 +114,9 @@ Users requested dark mode for better viewing at night
 - Persisted preference in localStorage
 
 ## Testing
-- ✅ Tested on Chrome, Firefox, Safari
-- ✅ Tested on mobile and desktop
-- ✅ Verified persistence across page loads
+- Tested on Chrome, Firefox, Safari
+- Tested on mobile and desktop
+- Verified persistence across page loads
 
 ## Screenshots
 [Include before/after screenshots]

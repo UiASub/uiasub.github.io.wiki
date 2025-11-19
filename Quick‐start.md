@@ -94,10 +94,10 @@ Once running, you'll see:
 
 Before committing:
 
-1. ✅ Test on both Norwegian (`/`) and English (`/en/`) versions
-2. ✅ Check responsive design (mobile, tablet, desktop)
-3. ✅ Verify all links work
-4. ✅ Test dynamic content loading (members, news, etc.)
+1. Test on both Norwegian (`/`) and English (`/en/`) versions
+2. Check responsive design (mobile, tablet, desktop)
+3. Verify all links work
+4. Test dynamic content loading (members, news, etc.)
 
 ## Deploying Changes
 
