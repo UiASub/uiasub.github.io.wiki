@@ -455,4 +455,4 @@ git commit -m "Merge main into feature branch"
 
 ---
 
-[← Authentication System](Authentication‐System) | [Contributing →](Contributing)
+[← Authentication System](Authentication-System) | [Contributing →](Contributing)

@@ -427,4 +427,4 @@ When adding/updating sponsors:
 
 ---
 
-[← News & Updates](News‐Updates) | [Back to Home](Home)
+[← News & Updates](News-Updates) | [Back to Home](Home)

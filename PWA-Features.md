@@ -480,4 +480,4 @@ location.reload(true)
 
 ---
 
-[← JavaScript & Logic](JavaScript‐Logic) | [Back to Home](Home)
+[← JavaScript & Logic](JavaScript-Logic) | [Back to Home](Home)

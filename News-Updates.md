@@ -304,4 +304,4 @@ For old news items:
 
 ---
 
-[← Project Structure](Project‐Structure) | [Sponsors Management →](Sponsors‐Management)
+[← Project Structure](Project-Structure) | [Sponsors Management →](Sponsors-Management)

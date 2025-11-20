@@ -137,4 +137,4 @@ Your changes will be live at [uiasub.github.io](https://uiasub.github.io) within
 
 ---
 
-[← Back to Home](Home) | [Project Structure →](Project‐Structure)
+[← Back to Home](Home) | [Project Structure →](Project-Structure)

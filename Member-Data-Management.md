@@ -216,4 +216,4 @@ node -e "JSON.parse(require('fs').readFileSync('data/members.json'))"
 
 ---
 
-[← Project Structure](Project‐Structure) | [Authentication System →](Authentication‐System)
+[← Project Structure](Project-Structure) | [Authentication System →](Authentication-System)
