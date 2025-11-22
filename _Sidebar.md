@@ -26,6 +26,7 @@
 - [JavaScript & Logic](JavaScript-Logic)
 - [Authentication System](Authentication-System)
 - [PWA Features](PWA-Features)
+- [Analytics](Analytics)
 
 ---
 

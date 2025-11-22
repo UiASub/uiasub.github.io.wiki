@@ -26,6 +26,7 @@ UiASub is a student organization at the University of Agder focused on underwate
 - **[JavaScript & Logic](JavaScript-Logic)** - Frontend functionality and scripts
 - **[Authentication System](Authentication-System)** - Discord OAuth and internal tools
 - **[PWA Features](PWA-Features)** - Progressive Web App functionality
+- **[Analytics](Analytics)** - Umami analytics and tracking
 
 ### Contributing
 

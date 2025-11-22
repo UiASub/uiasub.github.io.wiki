@@ -313,19 +313,19 @@ function showInstallButton() {
 
 ### What Works Offline
 
-- ✅ Home page
-- ✅ About page (cached member data)
-- ✅ ROV page
-- ✅ Static content pages
-- ✅ Cached images and assets
+- Home page
+- About page (cached member data)
+- ROV page
+- Static content pages
+- Cached images and assets
 
 ### What Requires Connection
 
-- ❌ News feed (if not cached)
-- ❌ GitHub projects
-- ❌ Authentication
-- ❌ Equipment management
-- ❌ Contact form submission
+- News feed (if not cached)
+- GitHub projects
+- Authentication
+- Equipment management
+- Contact form submission
 
 ### Offline UX
 
@@ -346,7 +346,7 @@ function showOfflineNotice() {
   notice.id = 'offline-notice'
   notice.className = 'offline-notice'
   notice.innerHTML = `
-    <span>📡 You're offline</span>
+    <span>You're offline</span>
   `
   document.body.appendChild(notice)
 }
@@ -433,10 +433,10 @@ Run PWA audit in Chrome DevTools:
 
 **Check**:
 
-- ✅ HTTPS enabled (or localhost)
-- ✅ Service worker file at root
-- ✅ No JavaScript errors
-- ✅ Browser supports service workers
+- HTTPS enabled (or localhost)
+- Service worker file at root
+- No JavaScript errors
+- Browser supports service workers
 
 ### Cache not updating
 
@@ -462,12 +462,12 @@ location.reload(true)
 
 **Requirements**:
 
-- ✅ Valid manifest.webmanifest
-- ✅ Service worker registered
-- ✅ HTTPS enabled
-- ✅ Icons provided (192px, 512px)
-- ✅ start_url resolves
-- ✅ No console errors
+- Valid manifest.webmanifest
+- Service worker registered
+- HTTPS enabled
+- Icons provided (192px, 512px)
+- start_url resolves
+- No console errors
 
 ## Best Practices
 
@@ -480,4 +480,4 @@ location.reload(true)
 
 ---
 
-[← JavaScript & Logic](JavaScript-Logic) | [Back to Home](Home)
+[← JavaScript & Logic](JavaScript-Logic) | [Analytics →](Analytics)
