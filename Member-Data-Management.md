@@ -63,7 +63,19 @@ Members are automatically organized into sections based on their `group` field:
 
 ### Group Display Order
 
-Groups are rendered in the order listed above. Members within each group are rendered in the order they appear in the JSON file.
+The order members appear is determined by two factors:
+
+1. **Group order** - Members are displayed in groups in this specific order (lines 9-16):
+   - Leadership
+   - Data
+   - Electronics
+   - Mechanical
+   - Marketing
+   - Members
+
+2. **Within each group** - Members appear in the same order as they appear in the `members.json` file (line 22: `members.filter(m => m.group === group.id)` preserves the original array order).
+
+So if you want to change the order of members within a group, simply reorder them in the `members.json` file. The first person with `"group": "leadership"` will appear first in the Leadership section, the second will appear second, etc.
 
 ## Adding a New Member
 
